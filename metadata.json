@@ -1,0 +1,7 @@
+{
+  "name": "HamletAI - Iraq Elections Dashboard",
+  "description": "A real-time operations dashboard for monitoring the Iraq elections, powered by HamletAI. Features live agent tracking, alert management, data visualization, and advanced AI analysis capabilities from Google Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
